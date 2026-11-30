@@ -93,6 +93,7 @@
 
   home.packages = with pkgs; [
     # --- 构建 / 运行时 ---
+    uv
     nodejs_24
     typescript
     go_latest
@@ -146,6 +147,7 @@
     aoc-cli
 
     # --- 其他工具 ---
+    ffmpeg
     pandoc
     ripgrep
     fd
