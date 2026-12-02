@@ -97,7 +97,6 @@
     nodejs_24
     typescript
     go_latest
-    clang-tools
     bun
 
     # formatter / lsp
@@ -131,11 +130,6 @@
     nvimpager
     neovim
     tea
-    lldb
-    lld
-    cmake
-    ninja
-    pkg-config
     ansible
     devenv
 
