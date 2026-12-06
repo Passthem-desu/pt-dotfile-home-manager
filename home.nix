@@ -118,7 +118,8 @@
     nixfmt
     gopls
     ruff
-    basedpyright
+    # basedpyright
+    ty
     just-lsp
     tinymist
     dockerfile-language-server
