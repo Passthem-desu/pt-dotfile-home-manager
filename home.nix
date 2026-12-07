@@ -1,10 +1,5 @@
 { pkgs, config, ... }:
 {
-  imports = [ ./modules/vdesk ];
-
-  vdesk.enable = true;
-  vdesk.xwayland = true;
-
   home.username = "passthem";
   home.homeDirectory = "/home/passthem";
   home.stateVersion = "26.05";
@@ -153,6 +148,5 @@
     imagemagick
     chafa
     timg
-    python3Packages.vncdotool
   ];
 }
