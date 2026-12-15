@@ -148,5 +148,6 @@
     imagemagick
     chafa
     timg
+    silicon
   ];
 }
