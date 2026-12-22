@@ -99,7 +99,6 @@
     eslint
     # vscode-eslint-language-server 等 vscode 系 LSP
     vscode-langservers-extracted
-    typescript-language-server
     astro-language-server
     svelte-language-server
     vue-language-server
@@ -113,6 +112,7 @@
     nixfmt
     gopls
     ruff
+    vtsls
     # basedpyright
     ty
     just-lsp
