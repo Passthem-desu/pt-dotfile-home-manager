@@ -93,6 +93,7 @@
     typescript
     go_latest
     bun
+    shader-slang
 
     # formatter / lsp
     prettier
